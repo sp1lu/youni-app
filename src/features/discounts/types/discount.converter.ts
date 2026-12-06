@@ -22,6 +22,8 @@ export const discountConverter = {
             email: data['email'] ?? '',
             img: data['img'] ?? '',
             phone: data['phone'] ?? '',
+            website: data['website'] ?? '',
+            social: data['social'] ?? '',
             title: data['title'] ?? '',
             isFeatured: data['isFeatured'] ?? false,
             city: data['city'] ?? 'genova',

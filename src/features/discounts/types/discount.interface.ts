@@ -7,6 +7,8 @@ export interface Discount {
     content: any,
     email: string,
     phone: string,
+    website: string,
+    social: string,
     address: string,
     isFeatured: boolean,
     city: string,

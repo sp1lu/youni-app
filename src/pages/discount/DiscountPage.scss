@@ -59,6 +59,14 @@
     @include masked-icon('/icons/location_on_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg', var(--neutral-800, black));
 }
 
+.discount-page .discount-contact__website-icon {
+    @include masked-icon('/icons/language_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg', var(--neutral-800, black));
+}
+
+.discount-page .discount-contact__social-icon {
+    @include masked-icon('/icons/tag_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg', var(--neutral-800, black));
+}
+
 .discount-page .discount-contact__icon {
     display: inline-block;
     width: 24px;
