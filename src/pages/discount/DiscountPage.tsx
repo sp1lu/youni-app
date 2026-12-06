@@ -107,14 +107,20 @@ function DiscountPage() {
                                         <span className='discount-contact__icon discount-contact__address-icon'></span>
                                         {discount.address}
                                     </a>
-                                    <a href={discount.website} target='_blank' className='discount-contact'>
-                                        <span className='discount-contact__icon discount-contact__website-icon'></span>
-                                        {discount.website}
-                                    </a>
-                                    <a href={discount.social} target='_blank' className='discount-contact'>
-                                        <span className='discount-contact__icon discount-contact__social-icon'></span>
-                                        {discount.social}
-                                    </a>
+                                    {
+                                        discount.website ?
+                                            <a href={discount.website} target='_blank' className='discount-contact'>
+                                                <span className='discount-contact__icon discount-contact__website-icon'></span>
+                                                {discount.website}
+                                            </a> : ''
+                                    }
+                                    {
+                                        discount.social ?
+                                            <a href={discount.social} target='_blank' className='discount-contact'>
+                                                <span className='discount-contact__icon discount-contact__social-icon'></span>
+                                                {discount.social}
+                                            </a> : ''
+                                    }
                                 </div>
                             </div>
                         </div>
